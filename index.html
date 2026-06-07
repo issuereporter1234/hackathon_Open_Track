@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ray-Ban Meta Shopping List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-icon">🕶️</span>
+        <div>
+          <h1>Ray-Ban Meta Shopping List</h1>
+          <p>Quick shopping list for smart glasses</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="addForm" class="input-row">
+        <input id="itemInput" type="text" placeholder="Add an item..." autocomplete="off" />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="toolbar">
+        <button id="clearAllBtn" class="secondary">Clear all</button>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <span id="holdThresholdText">Hold to check: 1200 ms</span>
+          <span id="countText">0 items</span>
+        </div>
+      </div>
+
+      <ul id="shoppingList" class="shopping-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
