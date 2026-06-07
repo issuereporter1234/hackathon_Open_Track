@@ -1,5 +1,7 @@
 # Ray-Ban Meta Shopping List
 
+This project is built for the Hackathon Start Hack challenge and is called **Open Track**.
+
 A dual-device shopping list app: **Phone** (logic & data) manages the list, **Glasses** (webview) displays and interacts with items.
 
 ## Architecture
